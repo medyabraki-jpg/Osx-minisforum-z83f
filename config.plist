@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+
+  <!-- PlatformInfo -->
+  <key>PlatformInfo</key>
+  <dict>
+    <key>Generic</key>
+    <dict>
+      <key>SystemProductName</key>
+      <string>Macmini7,1</string>
+      <key>SystemSerialNumber</key>
+      <string>ABCDEFG12345</string>
+      <key>MLB</key>
+      <string>ABCDEFG12345</string>
+      <key>SystemUUID</key>
+      <string>00000000-0000-0000-0000-000000000000</string>
+    </dict>
+  </dict>
+
+  <!-- Boot -->
+  <key>Misc</key>
+  <dict>
+    <key>Boot</key>
+    <dict>
+      <key>Timeout</key>
+      <integer>3</integer>
+      <key>ConsoleMode</key>
+      <integer>0</integer>
+    </dict>
+  </dict>
+
+  <!-- Kernel -->
+  <key>Kernel</key>
+  <dict>
+    <key>Add</key>
+    <array>
+      <dict>
+        <key>BundlePath</key>
+        <string>Lilu.kext</string>
+        <key>Enabled</key>
+        <true/>
+      </dict>
+      <dict>
+        <key>BundlePath</key>
+        <string>WhateverGreen.kext</string>
+        <key>Enabled</key>
+        <true/>
+      </dict>
+      <dict>
+        <key>BundlePath</key>
+        <string>NVMeFix.kext</string>
+        <key>Enabled</key>
+        <true/>
+      </dict>
+      <dict>
+        <key>BundlePath</key>
+        <string>USBInjectAll.kext</string>
+        <key>Enabled</key>
+        <true/>
+      </dict>
+      <dict>
+        <key>BundlePath</key>
+        <string>AirportBrcmFixup.kext</string>
+        <key>Enabled</key>
+        <true/>
+      </dict>
+      <dict>
+        <key>BundlePath</key>
+        <string>BrcmFirmwareRepo.kext</string>
+        <key>Enabled</key>
+        <true/>
+      </dict>
+    </array>
+  </dict>
+
+  <!-- UEFI Drivers -->
+  <key>UEFI</key>
+  <dict>
+    <key>Drivers</key>
+    <array>
+      <string>OpenCore.efi</string>
+      <string>ApfsDriverLoader.efi</string>
+    </array>
+  </dict>
+
+  <!-- Boot Arguments -->
+  <key>NVRAM</key>
+  <dict>
+    <key>Add</key>
+    <dict>
+      <key>7C436110-AB2A-4BBB-A880-FE41995C9F82</key>
+      <dict>
+        <key>boot-args</key>
+        <string>-v keepsyms=1 debug=0x100</string>
+      </dict>
+    </dict>
+  </dict>
+
+</dict>
+</plist>
